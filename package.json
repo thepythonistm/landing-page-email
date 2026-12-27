@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "nodemailer": "^11.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "landing-page-react",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "dev:server": "node --env-file-if-exists=.env server/index.js",
+    "start": "node --env-file-if-exists=.env server/index.js"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
